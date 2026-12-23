@@ -1,6 +1,6 @@
 # 💻 About Me
 
-👋 Hi! I'm a **Software Engineer** with a passion for building innovative applications and solving complex problems. I have a **B.Sc. in Software Engineering** (GPA: **92.6**) and experience in **full-stack development, system architecture, and AI-driven applications**.
+👋 Hi! I'm a **Software Engineer** with a passion for building innovative applications and solving complex problems. I have a **B.Sc. in Software Engineering** (GPA: **92.4**) and experience in **full-stack development, system architecture, and AI-driven applications**.
 
 ## 🚀 Technical Skills
 

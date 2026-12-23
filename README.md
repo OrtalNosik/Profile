@@ -12,7 +12,6 @@
 ## 📫 Connect With Me
 - **GitHub:** https://github.com/OrtalNosik
 - **LinkedIn:** https://www.linkedin.com/in/ortal-nosik/
-- **Portfolio:** https://rionely.com/ortal/
 
 ### 🌟 Let’s create something amazing together!
 
